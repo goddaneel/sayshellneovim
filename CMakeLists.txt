@@ -4,7 +4,7 @@
 cmake_minimum_required(VERSION 3.31.6)
 
 ## project
-project(sayshellneovim)
+project(sayshellneovim LANGUAGES NONE)
 
 
 
@@ -17,6 +17,16 @@ find_program(_gs_exec_tar NAMES "tar" REQUIRED)
 ## set
 set(_gs_exec_yq "${_gs_exec_yq}" "-r")
 set(_gs_exec_tar "${_gs_exec_tar}" "--strip-components=1" "-xf")
+
+
+
+### environment
+## prefix
+if(CMAKE_INSTALL_PREFIX_INITIALIZED_TO_DEFAULT)
+        set(CMAKE_INSTALL_PREFIX "/"
+                CACHE PATH "Prefix Path" FORCE
+        )
+endif()
 
 
 
