@@ -22,13 +22,13 @@ install_data('execute/slnvimqt.lua',
 install_emptydir('/usr/lib',
     install_mode : 'rwxr-xr-x')
 
-install_emptydir('/usr/lib/sayshellneovim',
+install_emptydir('/usr/lib/slnvim',
     install_mode : 'rwxr-xr-x')
 
-install_emptydir('/usr/lib/sayshellneovim/custom',
+install_emptydir('/usr/lib/slnvim/custom',
     install_mode : 'rwxr-xr-x')
 
 install_subdir('config',
-    install_dir : '/usr/lib/sayshellneovim/custom/config',
+    install_dir : '/usr/lib/slnvim/custom/config',
     strip_directory : true,
     install_mode : 'rwxr-xr-x')
