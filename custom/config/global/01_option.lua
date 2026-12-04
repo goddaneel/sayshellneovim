@@ -105,3 +105,4 @@ vim.o.viminfo = ""
 --- vim.g
 -- netrw
 vim.g.netrw_mousemaps = 0
+vim.g.netrw_keepdir = 0
