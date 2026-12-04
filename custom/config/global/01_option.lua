@@ -93,3 +93,9 @@ vim.o.autochdir = true
 vim.o.autoread = false
 vim.o.backup = false
 vim.o.viminfo = ""
+
+
+
+--- vim.g
+-- netrw
+vim.g.netrw_mousemaps = 0
