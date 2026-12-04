@@ -13,7 +13,7 @@ install_data('execute/slnvim.lua',
     install_mode : 'rwxr-xr-x')
 
 install_data('execute/slnvimqt.lua',
-    rename : 'slnvim',
+    rename : 'slnvimqt',
     install_dir : '/usr/bin',
     install_mode : 'rwxr-xr-x')
 
