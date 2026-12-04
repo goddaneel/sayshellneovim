@@ -8,8 +8,8 @@ local _la_vim_runtimepath = {}
 --- path
 -- package.path
 _la_package_path = {
-        "/usr/lib/sayshellneovim/custom/config/global/?.lua",
-        "/usr/lib/sayshellneovim/custom/config/ftplugin/?.lua",
+        "/usr/lib/slnvim/custom/config/global/?.lua",
+        "/usr/lib/slnvim/custom/config/ftplugin/?.lua",
         package.path,
 }
 
@@ -18,7 +18,7 @@ package.path = table.concat(_la_package_path, ";")
 
 -- vim.o.runtimepat
 _la_vim_runtimepath = {
-        "/usr/lib/sayshellneovim/custom/config",
+        "/usr/lib/slnvim/custom/config",
         vim.o.runtimepath,
 }
 

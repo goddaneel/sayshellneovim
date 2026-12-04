@@ -7,10 +7,10 @@ local _la_exec_neovim = {}
 
 -- variable
 _la_exec_neovim = {
-        "/usr/lib/sayshellneovim/backend/neovim/bin/nvim",
+        "/usr/lib/slnvim/backend/neovim/bin/nvim",
         "--clean",
         "-u",
-        "/usr/lib/sayshellneovim/custom/config/config.lua",
+        "/usr/lib/slnvim/custom/config/config.lua",
         table.concat({...}, " "),
 }
 
