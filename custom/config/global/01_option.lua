@@ -46,6 +46,7 @@ vim.o.report = 0
 vim.o.showmode = true
 vim.o.showcmd = true
 vim.o.laststatus = 2
+vim.o.showtabline = 2
 
 
 -- status winbar
@@ -78,6 +79,11 @@ vim.o.statusline = ([[
 %([%{&enc}]%)
 [%{mode()}]
 ]]):gsub("[%c%s]", "")..""
+
+
+-- spilt
+vim.o.splitright = true
+vim.o.splitbelow = true
 
 
 -- search
